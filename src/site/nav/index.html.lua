@@ -1,5 +1,5 @@
 local show_codeberg = false
-local responsive_width = show_codeberg and px(490) or px(300)
+local responsive_width = px(299)
 
 local socials = {
 	-- platform corresponds to FaIcon ids, and is also shown as text
@@ -12,22 +12,22 @@ local socials = {
 		platform = 'Twitter',
 		url = 'https://x.com/apeiros46b',
 	},
-	{
-		platform = 'Last.fm',
-		url = 'https://last.fm/user/Apeiros-46B',
-	},
+	-- {
+	-- 	platform = 'Last.fm',
+	-- 	url = 'https://last.fm/user/Apeiros-46B',
+	-- },
 	{
 		platform = 'Email',
 		url = 'mailto:me@apeiros.xyz',
-	}
+	},
 }
 
-if show_codeberg then
-	require('table').insert(socials, 2, {
-		platform = 'Codeberg',
-		url = 'https://codeberg.org/Apeiros',
-	})
-end
+-- if show_codeberg then
+-- 	require('table').insert(socials, 2, {
+-- 		platform = 'Codeberg',
+-- 		url = 'https://codeberg.org/Apeiros',
+-- 	})
+-- end
 
 GlobalStyles {
 	Rule '#title' {
